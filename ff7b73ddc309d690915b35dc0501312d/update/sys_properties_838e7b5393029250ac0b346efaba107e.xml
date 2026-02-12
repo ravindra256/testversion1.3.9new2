@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>&lt;h1&gt;GAA Google Cloud Connector privacy policy&lt;/h1&gt;&#13;
+&#13;
+&lt;p&gt;Google Cloud Connector for GAA is is designed to upload documents (attachments) to Google Cloud Storage.&lt;br&gt;&#13;
+Data exchange process uses protected Google Cloud REST API through SSL connection.&lt;/p&gt;&#13;
+&lt;p&gt;Data will be stored in accordance with Google Cloud Storage policy. Data will be available to the Google Cloud Storage administrator.&lt;/p&gt;&#13;
+&lt;p&gt;Your consent is required to enable content upload to Google Cloud Storage.&lt;/p&gt;&#13;
+&lt;p&gt;Select the checkbox below to accept GAA Google Cloud Connector privacy policy.&lt;/p&gt;&#13;
+&#13;
+Accept GAA Google Cloud Connector privacy policy.</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>true</is_private>
+        <name>x_gent3_gaa_gc.privacy_policy_consent</name>
+        <read_roles>x_gent3_gaa.admin</read_roles>
+        <suffix>privacy_policy_consent</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-29 07:37:46</sys_created_on>
+        <sys_id>838e7b5393029250ac0b346efaba107e</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>x_gent3_gaa_gc.privacy_policy_consent</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_properties_838e7b5393029250ac0b346efaba107e</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-09 16:15:26</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles>x_gent3_gaa.admin</write_roles>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=838e7b5393029250ac0b346efaba107e"/>
+</record_update>

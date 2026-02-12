@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_gent3_gaa_gc.GAAGCUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Utility functions for Google Cloud Storage</description>
+        <mobile_callable>false</mobile_callable>
+        <name>GAAGCUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * Genus Attachments Archiver - Google Cloud Storage utility functions.
+ * 
+ * @author Sergey Popov
+ */
+class GAAGCUtils {
+
+    /**
+     * Return RestMessageV2 object with OAuth2 authentication for the specified repository
+     * @param {object} repo GAA Repository Profile
+     * @param {string} method HTTP method
+     * @returns Initialized RestMessageV2 object
+     */
+    getAuthenticatedRequest(repo, method = null) {
+        let request = new sn_ws.RESTMessageV2();
+        if (method)
+            request.setHttpMethod(method);
+
+        request.setAuthenticationProfile("oauth2", repo.authProfile);
+        request.setRequestorProfile(repo.authProfile);
+        return request;
+    }
+
+    /**
+     * Return object upload URL for the specified Archived Attachment Record
+     * @see https://cloud.google.com/storage/docs/json_api/v1/objects/insert
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @param {string} uploadType 'media' or 'resumable'
+     * @returns Object upload URL
+     */
+    getObjectUploadURL(gaaGR, uploadType) {
+        return "https://storage.googleapis.com/upload/storage/v1/b/" + encodeURIComponent(gaaGR.ext_archive_bucket) + "/o?uploadType=" + uploadType + "&name=" + encodeURIComponent(gaaGR.ext_archive_object);
+    }
+
+    /**
+     * Return object download URL for the specified Archived Attachment Record
+     * @see https://cloud.google.com/storage/docs/json_api/v1/objects/get
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @returns Object download URL
+     */
+    getObjectDownloadURL(gaaGR) {
+        return this.getObjectBaseURL(gaaGR) + "?alt=media";
+    }
+
+    /**
+     * Return object metadata URL for the specified Archived Attachment Record
+     * @see https://cloud.google.com/storage/docs/json_api/v1/objects/get
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @returns Object metadata URL
+     */
+    getObjectMetadataURL(gaaGR) {
+        return this.getObjectBaseURL(gaaGR) + "?alt=json";
+    }
+
+    /**
+     * Return object delete URL for the specified Archived Attachment Record
+     * @see https://cloud.google.com/storage/docs/json_api/v1/objects/delete
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @returns Object delete URL
+     */
+    getObjectDeleteURL(gaaGR) {
+        return this.getObjectBaseURL(gaaGR);
+    }
+
+    /**
+     * Return base storage url URL for the specified Archived Attachment Record:
+     * https://storage.googleapis.com/storage/v1/b/[bucket]/o/[object]
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @returns Object base storage URLs
+     */
+    getObjectBaseURL(gaaGR) {
+        return "https://storage.googleapis.com/storage/v1/b/" + encodeURIComponent(gaaGR.ext_archive_bucket) + "/o/" + encodeURIComponent(gaaGR.ext_archive_object);
+    }
+
+    /**
+     * Return URL of Google Cloud console page with the archive description
+     * @param {GlideRecord} gaaGR Archived Attachment Record
+     * @returns GC Console URL of the archived file
+     */
+    getObjectCloudUIURL(gaaGR) {
+        let gcObjectId = gaaGR.ext_archive_bucket + "/" + gaaGR.ext_archive_object;
+        let escapedId = encodeURI(gcObjectId).replace(/[!'()*]/g, function (c) { return '%' + c.charCodeAt(0).toString(16); });
+        return "https://console.cloud.google.com/storage/browser/_details/" + escapedId + "?authuser=1";
+    }
+
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-24 13:13:05</sys_created_on>
+        <sys_id>54227bb3c3d51210a87798ec05013104</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>GAAGCUtils</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy>protected</sys_policy>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_script_include_54227bb3c3d51210a87798ec05013104</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-03 09:39:59</sys_updated_on>
+    </sys_script_include>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>54227bb3c3d51210a87798ec05013104</id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-24 13:13:05</sys_created_on>
+        <sys_id>4e423bbfc3951210a87798ec050131e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-24 13:13:05</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

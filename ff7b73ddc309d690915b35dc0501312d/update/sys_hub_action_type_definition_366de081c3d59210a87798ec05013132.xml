@@ -1,0 +1,1658 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation>Initiate attachment download from Google Cloud</annotation>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="">{}</category>
+        <copied_from>2503d07bc3411210a87798ec050131e9</copied_from>
+        <copied_from_name>GAA GC Upload With Metadata</copied_from_name>
+        <description>Initiate attachment download from Google Cloud. 
+
+This action does not wait for download to complete. 
+
+Use "GAA GC Download Wait For Complete" to handle download completion event.</description>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>gaa_gc_restore_attachment</internal_name>
+        <label_cache>[{"name":"{{action.archived_attachment_record}}","label":"action➛Archived Attachment Record","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.aa_record}}","label":"action➛Archived Attachment Record","type":"action","ref":"","reference_display":"Archived Attachment","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].__step_status__.code}}","label":"step➛Script step➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].__step_status__.message}}","label":"step➛Script step➛Step Status➛Message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}","label":"step➛Script step➛Error Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"b7263924-26ac-448a-ae11-98a939c8435a"}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_message}}","label":"step➛Script step➛Error Message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"fee2cf44-750a-4567-ab0c-c6a016a28f2a"}}]</label_cache>
+        <master_snapshot>5dbeecc1c3d59210a87798ec050131e6</master_snapshot>
+        <master_snapshot_digest/>
+        <name>GAA GC Download Start</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>366de081c3d59210a87798ec05013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GAA GC Download Start</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_366de081c3d59210a87798ec05013132</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-01-30 11:33:20</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=366de081c3d59210a87798ec05013132"/>
+    <sys_variable_value action="delete_multiple" query="document_key=366de081c3d59210a87798ec05013132"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>366de081c3d59210a87798ec05013132</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>1b6de081c3d59210a87798ec050131c5</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:00</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FD436de08139d5921083dd89978996a28d":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FD436de08139d5921083dd89978996a28d.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a8fe6321-09b0-4b2b-a119-0b0d552653bb\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD436de08139d5921083dd89978996a28d\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">076de081c3d59210a87798ec050131ac</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>366de081c3d59210a87798ec05013132</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>936de081c3d59210a87798ec050131c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:42</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">c36de081c3d59210a87798ec050131b0</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132^id=366de081c3d59210a87798ec05013132"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=366de081c3d59210a87798ec05013132^sys_idNOT IN7a6de081c3d59210a87798ec05013140"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</action>
+        <cid>7de138e9-962e-4e3c-8e4f-c1d5e10d280b</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:41</sys_created_on>
+        <sys_id>7a6de081c3d59210a87798ec05013140</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 14:32:14</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7a6de081c3d59210a87798ec05013140"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7a6de081c3d59210a87798ec05013140</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:41</sys_created_on>
+        <sys_id>076de081c3d59210a87798ec05013176</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 14:32:14</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        new GAAGCProcessor().executeAsyncDownload (inputs["aa_record"]);&#13;
+    } catch (e) {        &#13;
+        new x_gent3_gaa.GAACore().setScriptStepErrorOutputs(e, outputs);&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7a6de081c3d59210a87798ec05013140</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:41</sys_created_on>
+        <sys_id>0f6de081c3d59210a87798ec05013175</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:41</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=7a6de081c3d59210a87798ec05013140"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>aa_record</field>
+        <id>7a6de081c3d59210a87798ec05013140</id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:41</sys_created_on>
+        <sys_id>cf6de081c3d59210a87798ec05013176</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:41</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_7a6de081c3d59210a87798ec05013140</table>
+        <value>{{action.aa_record}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140^id=7a6de081c3d59210a87798ec05013140"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=7a6de081c3d59210a87798ec05013140"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=7a6de081c3d59210a87798ec05013140"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=7a6de081c3d59210a87798ec05013140^sys_idNOT IN326de081c3d59210a87798ec05013144"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>aa_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">7a6de081c3d59210a87798ec05013140</model>
+        <model_id>7a6de081c3d59210a87798ec05013140</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_7a6de081c3d59210a87798ec05013140</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="x_gent3_gaa_archived_attachment">x_gent3_gaa_archived_attachment</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:41</sys_created_on>
+        <sys_id>326de081c3d59210a87798ec05013144</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:51:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=7a6de081c3d59210a87798ec05013140^sys_idNOT IN83704aa493861210ac0b346efaba1069,8f704aa493861210ac0b346efaba1070"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=b7263924-26ac-448a-ae11-98a939c8435a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>error_code</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Error Code</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">7a6de081c3d59210a87798ec05013140</model>
+        <model_id>7a6de081c3d59210a87798ec05013140</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:22:44</sys_created_on>
+        <sys_id>83704aa493861210ac0b346efaba1069</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:22:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=fee2cf44-750a-4567-ab0c-c6a016a28f2a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>error_message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Error Message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">7a6de081c3d59210a87798ec05013140</model>
+        <model_id>7a6de081c3d59210a87798ec05013140</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:22:44</sys_created_on>
+        <sys_id>8f704aa493861210ac0b346efaba1070</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:22:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7a6de081c3d59210a87798ec05013140"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>error_code</element>
+        <help/>
+        <hint/>
+        <label>Error Code</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:22:44</sys_created_on>
+        <sys_id>4b704aa493861210ac0b346efaba106f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Error Code</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140_error_code_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:22:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>error_message</element>
+        <help/>
+        <hint/>
+        <label>Error Message</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:22:44</sys_created_on>
+        <sys_id>c3704aa493861210ac0b346efaba1073</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Error Message</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140_error_message_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:22:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=366de081c3d59210a87798ec05013132^sys_idNOT IN7e6de081c3d59210a87798ec05013139"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=7abf4f71-a1d3-47fd-8838-2c8a615a2cd4</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_gent3_gaa_archived_attachment</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>aa_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Archived Attachment Record</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</model>
+        <model_id>366de081c3d59210a87798ec05013132</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_366de081c3d59210a87798ec05013132</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="x_gent3_gaa_archived_attachment">x_gent3_gaa_archived_attachment</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:40</sys_created_on>
+        <sys_id>7e6de081c3d59210a87798ec05013139</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7e6de081c3d59210a87798ec05013139"/>
+    <sys_hub_action_output action="delete_multiple" query="model=366de081c3d59210a87798ec05013132^sys_idNOT IN076de081c3d59210a87798ec050131ac,c36de081c3d59210a87798ec050131b0"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD436de08139d5921083dd89978996a28d</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>ff7b73ddc309d690915b35dc0501312d</scope_name>
+        <serialized_content>{"FlowDesigner:FD436de08139d5921083dd89978996a28d":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FD436de08139d5921083dd89978996a28d.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a8fe6321-09b0-4b2b-a119-0b0d552653bb\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD436de08139d5921083dd89978996a28d\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>076de081c3d59210a87798ec0501318d</sys_id>
+        <sys_mod_count>51</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:07</sys_updated_on>
+        <type>complex_object_schema</type>
+    </sys_complex_object>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FD436de08139d5921083dd89978996a28d,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=a8fe6321-09b0-4b2b-a119-0b0d552653bb</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</model>
+        <model_id>366de081c3d59210a87798ec05013132</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>076de081c3d59210a87798ec050131ac</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 12:13:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=076de081c3d59210a87798ec050131ac"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=076de081c3d59210a87798ec050131ac"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=d82d8f51-924a-47e2-a525-bbdd866291f8,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</model>
+        <model_id>366de081c3d59210a87798ec05013132</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>c36de081c3d59210a87798ec050131b0</sys_id>
+        <sys_mod_count>103</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c36de081c3d59210a87798ec050131b0"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c36de081c3d59210a87798ec050131b0"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=366de081c3d59210a87798ec05013132"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=366de081c3d59210a87798ec05013132^sys_idNOT IN576de081c3d59210a87798ec050131c7"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</action_type_id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>576de081c3d59210a87798ec050131c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:42</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=576de081c3d59210a87798ec050131c7^sys_idNOT IN66d589d0934e9690ac0b346efaba100d"/>
+    <sys_hub_status_condition action="INSERT_OR_UPDATE">
+        <action_status_metadata_id display_value="Created 2024-10-15 02:49:42">576de081c3d59210a87798ec050131c7</action_status_metadata_id>
+        <condition>{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}ISNOTEMPTY</condition>
+        <dont_treat_as_error>false</dont_treat_as_error>
+        <label>Script step error</label>
+        <order>1</order>
+        <status>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{\\\"code\\\":\\\"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}\\\"}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{\\\"message\\\":\\\"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_message}}\\\"}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</status>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-19 10:28:05</sys_created_on>
+        <sys_id>66d589d0934e9690ac0b346efaba100d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:00</sys_updated_on>
+    </sys_hub_status_condition>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>aa_record</element>
+        <help/>
+        <hint/>
+        <label>Archived Attachment Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_366de081c3d59210a87798ec05013132</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:40</sys_created_on>
+        <sys_id>7e6de081c3d59210a87798ec0501313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Archived Attachment Record</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_366de081c3d59210a87798ec05013132_aa_record_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_366de081c3d59210a87798ec05013132"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>576de081c3d59210a87798ec050131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:49:42</sys_created_on>
+        <sys_id>876de081c3d59210a87798ec050131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132___action_status___en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:49:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_366de081c3d59210a87798ec05013132"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=366de081c3d59210a87798ec05013132^sys_idNOT IN3dbe2005c3d59210a87798ec05013151"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</action_id>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"3dbe2005c3d59210a87798ec05013151","name":"plan","plan_signature":null}}</plan>
+        <snapshot>053c13cd47569210e2d654f3836d4340</snapshot>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3dbe2005c3d59210a87798ec05013151</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:08</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation>Initiate attachment download from Google Cloud</annotation>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="">{}</category>
+        <copied_from>2503d07bc3411210a87798ec050131e9</copied_from>
+        <copied_from_name/>
+        <description>Initiate attachment download from Google Cloud. 
+
+This action does not wait for download to complete. 
+
+Use "GAA GC Download Wait For Complete" to handle download completion event.</description>
+        <flow_priority/>
+        <internal_name>gaa_gc_restore_attachment</internal_name>
+        <label_cache>[{"name":"{{action.archived_attachment_record}}","label":"action➛Archived Attachment Record","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.aa_record}}","label":"action➛Archived Attachment Record","type":"action","ref":"","reference_display":"Archived Attachment","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].__step_status__.code}}","label":"step➛Script step➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].__step_status__.message}}","label":"step➛Script step➛Step Status➛Message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}","label":"step➛Script step➛Error Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"b7263924-26ac-448a-ae11-98a939c8435a"}},{"name":"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_message}}","label":"step➛Script step➛Error Message","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"fee2cf44-750a-4567-ab0c-c6a016a28f2a"}}]</label_cache>
+        <master>true</master>
+        <name>GAA GC Download Start</name>
+        <natlang/>
+        <outputs/>
+        <parent_action display_value="GAA GC Download Start">366de081c3d59210a87798ec05013132</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5dbeecc1c3d59210a87798ec050131e6</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:07</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_variable_value action="delete_multiple" query="document_key=5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>5dbeecc1c3d59210a87798ec050131e6</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>65be2005c3d59210a87798ec05013125</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:08</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">55be2005c3d59210a87798ec05013119</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>5dbeecc1c3d59210a87798ec050131e6</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>edbe2005c3d59210a87798ec05013124</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:19</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">d1be2005c3d59210a87798ec0501311d</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6^id=5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=5dbeecc1c3d59210a87798ec050131e6^sys_idNOT IN59beecc1c3d59210a87798ec050131f0"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="GAA GC Download Start">5dbeecc1c3d59210a87798ec050131e6</action>
+        <cid>7de138e9-962e-4e3c-8e4f-c1d5e10d280b</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>59beecc1c3d59210a87798ec050131f0</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 14:32:27</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>59beecc1c3d59210a87798ec050131f0</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>1dbe2005c3d59210a87798ec0501310a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:18</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>59beecc1c3d59210a87798ec050131f0</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>ddbe2005c3d59210a87798ec0501310a</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 14:32:27</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    try {&#13;
+        new GAAGCProcessor().executeAsyncDownload (inputs["aa_record"]);&#13;
+    } catch (e) {        &#13;
+        new x_gent3_gaa.GAACore().setScriptStepErrorOutputs(e, outputs);&#13;
+    }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>aa_record</field>
+        <id>59beecc1c3d59210a87798ec050131f0</id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>19be2005c3d59210a87798ec0501310b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_59beecc1c3d59210a87798ec050131f0</table>
+        <value>{{action.aa_record}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0^id=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=59beecc1c3d59210a87798ec050131f0^sys_idNOT IN91be2005c3d59210a87798ec05013100"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>aa_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>aa_record</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">59beecc1c3d59210a87798ec050131f0</model>
+        <model_id>59beecc1c3d59210a87798ec050131f0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_59beecc1c3d59210a87798ec050131f0</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="x_gent3_gaa_archived_attachment">x_gent3_gaa_archived_attachment</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>91be2005c3d59210a87798ec05013100</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=59beecc1c3d59210a87798ec050131f0^sys_idNOT IN7cb0cea493861210ac0b346efaba1088,fcb0cea493861210ac0b346efaba1084"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=fee2cf44-750a-4567-ab0c-c6a016a28f2a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>error_message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Error Message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">59beecc1c3d59210a87798ec050131f0</model>
+        <model_id>59beecc1c3d59210a87798ec050131f0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:23:40</sys_created_on>
+        <sys_id>7cb0cea493861210ac0b346efaba1088</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:23:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=b7263924-26ac-448a-ae11-98a939c8435a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>error_code</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Error Code</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">59beecc1c3d59210a87798ec050131f0</model>
+        <model_id>59beecc1c3d59210a87798ec050131f0</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:23:40</sys_created_on>
+        <sys_id>fcb0cea493861210ac0b346efaba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:23:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=59beecc1c3d59210a87798ec050131f0"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>error_code</element>
+        <help/>
+        <hint/>
+        <label>Error Code</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:23:40</sys_created_on>
+        <sys_id>30b0cea493861210ac0b346efaba1088</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Error Code</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0_error_code_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:23:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>error_message</element>
+        <help/>
+        <hint/>
+        <label>Error Message</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-11-20 09:23:40</sys_created_on>
+        <sys_id>b0b0cea493861210ac0b346efaba108b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Error Message</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_59beecc1c3d59210a87798ec050131f0_error_message_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 09:23:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=5dbeecc1c3d59210a87798ec050131e6^sys_idNOT IN19beecc1c3d59210a87798ec050131ea"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=7abf4f71-a1d3-47fd-8838-2c8a615a2cd4</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_gent3_gaa_archived_attachment</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>aa_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Archived Attachment Record</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="GAA GC Download Start">5dbeecc1c3d59210a87798ec050131e6</model>
+        <model_id>5dbeecc1c3d59210a87798ec050131e6</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_5dbeecc1c3d59210a87798ec050131e6</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="x_gent3_gaa_archived_attachment">x_gent3_gaa_archived_attachment</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>19beecc1c3d59210a87798ec050131ea</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=19beecc1c3d59210a87798ec050131ea"/>
+    <sys_hub_action_output action="delete_multiple" query="model=5dbeecc1c3d59210a87798ec050131e6^sys_idNOT IN55be2005c3d59210a87798ec05013119,d1be2005c3d59210a87798ec0501311d"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=a8fe6321-09b0-4b2b-a119-0b0d552653bb</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="GAA GC Download Start">5dbeecc1c3d59210a87798ec050131e6</model>
+        <model_id>5dbeecc1c3d59210a87798ec050131e6</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>55be2005c3d59210a87798ec05013119</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-11-20 12:13:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=55be2005c3d59210a87798ec05013119"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=55be2005c3d59210a87798ec05013119"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=d82d8f51-924a-47e2-a525-bbdd866291f8,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="GAA GC Download Start">5dbeecc1c3d59210a87798ec050131e6</model>
+        <model_id>5dbeecc1c3d59210a87798ec050131e6</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>d1be2005c3d59210a87798ec0501311d</sys_id>
+        <sys_mod_count>37</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d1be2005c3d59210a87798ec0501311d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d1be2005c3d59210a87798ec0501311d"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=5dbeecc1c3d59210a87798ec050131e6^sys_idNOT INadbe2005c3d59210a87798ec05013126"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="GAA GC Download Start">5dbeecc1c3d59210a87798ec050131e6</action_type_id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>adbe2005c3d59210a87798ec05013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:19</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=adbe2005c3d59210a87798ec05013126^sys_idNOT INc13c13cd47569210e2d654f3836d433f"/>
+    <sys_hub_status_condition action="INSERT_OR_UPDATE">
+        <action_status_metadata_id display_value="Created 2024-10-15 02:55:19">adbe2005c3d59210a87798ec05013126</action_status_metadata_id>
+        <condition>{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}ISNOTEMPTY</condition>
+        <dont_treat_as_error>false</dont_treat_as_error>
+        <label>Script step error</label>
+        <order>1</order>
+        <status>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{\\\"code\\\":\\\"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_code}}\\\"}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{\\\"message\\\":\\\"{{step[7de138e9-962e-4e3c-8e4f-c1d5e10d280b].error_message}}\\\"}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</status>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-04 15:36:08</sys_created_on>
+        <sys_id>c13c13cd47569210e2d654f3836d433f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-04 15:36:08</sys_updated_on>
+    </sys_hub_status_condition>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>aa_record</element>
+        <help/>
+        <hint/>
+        <label>Archived Attachment Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_5dbeecc1c3d59210a87798ec050131e6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:18</sys_created_on>
+        <sys_id>9dbeecc1c3d59210a87798ec050131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Archived Attachment Record</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_5dbeecc1c3d59210a87798ec050131e6_aa_record_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>95be2005c3d59210a87798ec0501311c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6___action_status___en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-15 09:55:19</sys_created_on>
+        <sys_id>edbe2005c3d59210a87798ec05013121</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-15 09:55:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_5dbeecc1c3d59210a87798ec050131e6"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>366de081c3d59210a87798ec05013132</sys_id>
+        <latest_snapshot>5dbeecc1c3d59210a87798ec050131e6</latest_snapshot>
+        <compiler_build>glide-xanadu-07-02-2024__patch7-02-27-2025_03-06-2025_0935.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>

@@ -1,0 +1,1055 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=4923727000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Handle Archive Attachment request for Google Cloud with 'archive-and-delete' type.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>archive_attachment_gc_archiveanddelete</internal_name>
+        <label_cache>[{"name":"c8890444-e874-4bcb-832c-eb17629a1f74.__status__","label":"4 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","usedInstances":{"7f2c4ac1-e70c-4451-9609-48d5889e2693":["error"]},"attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"53873c34-0f61-4519-9b79-894361a32742.__status__","label":"5 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","usedInstances":{"61dfa750-e50b-4527-a0a2-38a7ce24374d":["error"]},"attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Archived Attachment Record","reference":"x_gent3_gaa_archived_attachment","reference_display":"Archived Attachment","type":"reference","base_type":"reference","usedInstances":{"9db15d27-bbe4-46be-bd58-3d3e9a90aea6":["gaa_record"],"04d231fb-15b9-43a1-bffa-08079644c965":["aa_record"],"7ba5161f-90c7-4cc5-ad3a-da762a900bdf":["aa_record"],"37a32489-7ba6-4c85-8702-8b1c46534c37":["gaa_record"],"066f9e2e-7db9-47ff-b157-88b895b0c9ad":["aa_record"],"61dfa750-e50b-4527-a0a2-38a7ce24374d":["aa_record"],"251efa74-c386-4d5b-ad92-15aa078a56e6":["aa_record"],"35c5924a-8af4-42d2-9740-d5f9ebe4edc8":["aa_record"],"7b092cc1-6423-4251-b41d-69dce3e59b3a":["aa_record"],"4f1e2183-8301-46c7-9219-83c76f42e73a":["aa_record"],"2b5bf9e0-7443-433d-8b6f-fcf95bc44c43":["aa_record"],"9dfcd68c-44f0-421d-bf3b-506e1d9be432":["aa_record"],"7f2c4ac1-e70c-4451-9609-48d5889e2693":["aa_record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>034a2559c326d610915b35dc0501313e</master_snapshot>
+        <master_snapshot_digest/>
+        <name>GAA GC Archive Attachment (archive-and-delete)</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>bb4a6559c326d610915b35dc05013152</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:30:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8889580fc3991210a87798ec05013110</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GAA GC Archive Attachment (archive-and-delete)</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_hub_flow_8889580fc3991210a87798ec05013110</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-01-30 11:33:25</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-11-26 03:32:22">dff3098047e13210e2d654f3836d43bf</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=8889580fc3991210a87798ec05013110"/>
+    <sys_variable_value action="delete_multiple" query="document_key=8889580fc3991210a87798ec05013110"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_gent3_gaa_archived_attachment">stateCHANGESTOarchive-pending^ext_repository_type=gc^archive_mode=archive-and-delete<item display_value="archive-pending" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="archive-pending"/>
+            <item endquery="false" field="ext_repository_type" goto="false" newquery="false" operator="=" or="false" value="gc"/>
+            <item display_value="Archive and Delete" endquery="false" field="archive_mode" goto="false" newquery="false" operator="=" or="false" value="archive-and-delete"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bb4a6559c326d610915b35dc05013152</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:41</sys_updated_on>
+        <table>x_gent3_gaa_archived_attachment</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>8889580fc3991210a87798ec05013110</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:41</sys_created_on>
+        <sys_id>774a6559c326d610915b35dc05013153</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:41</sys_updated_on>
+        <trigger display_value="">bb4a6559c326d610915b35dc05013152</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=8889580fc3991210a87798ec05013110^sys_idNOT IN774a6559c326d610915b35dc05013153"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=8889580fc3991210a87798ec05013110"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=8889580fc3991210a87798ec05013110^sys_idNOT IN0c89580fc3991210a87798ec05013112"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>8889580fc3991210a87798ec05013110</id>
+        <name>Archive Attachment (GC, archive-and-delete)</name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:30:30</sys_created_on>
+        <sys_id>0c89580fc3991210a87798ec05013112</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:30:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0c89580fc3991210a87798ec05013112"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=8889580fc3991210a87798ec05013110^sys_idNOT IN0bd9dc8fc3991210a87798ec05013135,3ad9dc8fc3991210a87798ec05013131,cbd91ccfc3991210a87798ec050131ba"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</model>
+        <model_id>8889580fc3991210a87798ec05013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>0bd9dc8fc3991210a87798ec05013135</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:32:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0bd9dc8fc3991210a87798ec05013135"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</model>
+        <model_id>8889580fc3991210a87798ec05013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>3ad9dc8fc3991210a87798ec05013131</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:41</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3ad9dc8fc3991210a87798ec05013131"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</model>
+        <model_id>8889580fc3991210a87798ec05013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>cbd91ccfc3991210a87798ec050131ba</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:41</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cbd91ccfc3991210a87798ec050131ba"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=8889580fc3991210a87798ec05013110"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8889580fc3991210a87798ec05013110"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=8889580fc3991210a87798ec05013110^sys_idNOT IN43d91ccfc3991210a87798ec050131c0"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>43d91ccfc3991210a87798ec050131c0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:35:36</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+VaW3OjNhj9KwxP7UzSAWObOPuU5tLNTHbTcdLtQ5rVCEkYplh4QZC4O/nv/QQCYwwOtndbO5uHJNb1O9/l6Aj88FUPsMMC/VS/x07A9CPd54JFHAf38xmDZiGbEcdT2TfFnGIRRnP9VEQJO9LDiLJIPzWP9BQHCbubx9cUJsHQbIaarqtu+PyMJowLC00wRjginp8yirAQmHhT6ICR1I9nAZ5/UhPO1CDtrDpohiNYX8i9v+owIKAR4/rpwyPYLw0grsnM0YlBrB78GEbvpG86Q8sxe9TCDBuwRB13zWDRAH+Blj0LximDrVwcxKzBMxHD9JYH83KEB47NXTPFz7H/D6x+YshxLgPbCcv7iBf6hN3OhB/yvCU3KO8Mg2TKP+aGSlcxFyeBKFwFLUnMEGUzaZvcTW3t3nnh07jY6MrnGQzVGYQEB+UnCEXkO4lgsfSs6wfgY5Q7IQ6TKDNzfHl+O75Af57dn7+/HKPx5d39+Pr8/vJCf8nwoC+JXDG3UNmCcjgvZXyvfBbISMVeGAmwOSaRn6M+0vP/z4iAwCvLXo4WmRolHJZDZQxWcjZ3YunNGz8GXzwAnMJT2ZLQ796oJccJ10KIFvzSSBKBn4RWZIJ7PcUT5V/39yLxMv+onElxhNAUxfMYeYmDwIOTCbjN57NEINwf0JHZmor2kpeyMoGlH3T98UUGjgWMiEqeuX/E1U8f/Dj2+aTipBKjTMNViCU6yFet8GAONT4srI9LRacGFRVqGK2MtJo9aS0ragzUgW5M0u8ZljM0bInahH9d07CNAXapZRjOSYVuVrdvtUvUsrkKbh0BqZYuDNRvY6A4K5igQ3nUvVdYWa3YTrmXLieuWqcnA62I7nwPTasRtrURY5cZlzdfLCfeOmjfmOgxTTHMoAXGLkTegaXdIHwCatiCoR1M/p5EYcJpncPkmprPtcUI7Sflv58Pi8GqbO2GEVuPd3nE4aDchacX+VNUIObzrRi6Z5nMHvaHBhCzJTl5MBo5BPdc1x7azDRrDL3YuNGa/WLmVyoibSqpNipszLa0KUk34Of/38CdWFrlXCNH5337z8bnIae+ktd1Li66Yn3LUiWVxYtQxAILdv7+7ONvcD24VVe9Y2k2cMNnKBIUsVkY+3IvJOvpr8QwLDohn9VYNA2paixmg23HFNhHsA4Vbxs2pa0cR5xKxVed0wBJNPjpu1S88b3vg/nVdOu8lBEJLhbL6UuninRL4QoUzlgkXQDz9E9nNyoR3qm/V+PbD+/K5IB5T5iLGIkQYUpRxdEdCyD3yerlsttd8sljHMVMCHlqbS5VOKj2bA7ON6mc3zLkWsZaYaR9DPnx9WKcdsfgnMwS7IBO86pm6QIaFou0N4XaCYW3otEA6a/QvoRUXiVaYv4DXbVrxZUue3FzIYd7PTwyLZvYgBmEnNtnDjb7vQEe2UPLHtaEXG37dsP2R9J1JI20lX6apFPXokwba7uUUnUxtkXe1zJALW29IiN/XKfsJF2LMmt9vrCNsfuvdsv6BlMjFMgje+VcnwQ+ZUXfbvRW3SVdUNnm5EacER0M7BZyY24TuVU3X2eYaID9n6hYeX5JQ765mt37xNtFU8o9GQrdqtS4CDXo0GATzXc1pQcY1Zy5JjwGtRzA5Rg21OTuB6YxqhJrFXnJ1G8ad/4wYUVZQrOmCuiAgO0sGmsltOsTQEYtMqJtwrFvt3Jru3qsde+PhNyYKNIm3lkrmTZbt75mo2iq5PlysDtqxDeM+rs9v2ywYv9PWWn0fR6GLc7WkJPa8wpywK/5E+5/SRgiHuaT/BV+gesKwsow8bR8iJYPOVykOHjC81ivqwIoSVn16gUpNED985yQDxQoS1k0X4mkbNSSGRwaBxbDdUKgt0YIFBbHIgLMk3mVIItUePW1H1yomDsAnKZpreAcVF8CLJNKuw0tp3xvx1O+sr2KtfCnLDtgyufh2hQL4rH4SIOEyL4ZkJ0/fhSLbPQvWz1tItWvSihybDoEW/kkbaOipmPvtZpdCXF5DNZNWS6ItFY8alr/1edKbx/+TuJBeaRZPSjvfVvFsMWXCPVmyfD4L9oLGrbfKgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=8889580fc3991210a87798ec05013110^sys_idNOT IN0aebbd17c3d59210a87798ec0501314a,638e7894c3e51210a87798ec0501315b,76aa5c03c3d91210a87798ec0501318f,a78e7894c3e51210a87798ec05013159"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="GAA Handle Error">7eab3917c3d59210a87798ec0501315c</action_type>
+        <action_type_parent display_value="GAA Handle Error">22297113c3d59210a87798ec0501315d</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>7eab3917c3d59210a87798ec0501315c</compiled_snapshot>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>53873c34-0f61-4519-9b79-894361a32742</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-22 15:18:56</sys_created_on>
+        <sys_id>0aebbd17c3d59210a87798ec0501314a</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-06-27 09:00:04</sys_updated_on>
+        <ui_id>61dfa750-e50b-4527-a0a2-38a7ce24374d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YTW/bOBD9KwHPliHqW74F8RookDZA0/ZSFMKIomzu0pJLUWm8hv/7Di3asR2l0G6DbA++BMloOPPmzcwDma8bIgoyIbEHuZ/SmPlFmHrUhSSO04QzN3SpTyNKRqSCJUdPgExxVqsCTQ8gW2PbbG4UB82Lq1pdfV4V5teMjlmrFK/0douuhWhWEtZf7Am0sIWQBX4nk6/fRmQFCuNrrshkc/ZpKEAJOZfoeq3w/AOCudYa2GKJEK4+7iH3VKHXK2NSvOSYk3FrurXhPh7Z8YBBSEeEP2peFRyhlSAbPiJLqLDuWq3JRKsWDchIcVfJ9cFjISrdlb6Ex0b8jUl9b3SUd0Ieszmi9bM54gNbRgaHMsiRd2YZ7S8YPcspaLhHLEy36sB5LRhvOl4LXkIr9c2xrXO4W2lRV90RDbkcBo3Vsl1WHzqCySH+UcvbBmHzlSHOUGF5Ke8X9Y8DyzNR7Ti2H2XNQB65cpN7Jrg0Q9EsaqUxYsOU6CCPCEJSIm+1qWhDWvHpeXc7Y19/ueSmmGwJq5Wo5tlK1Q9iBwerW47nEv8Yl7L+YZKKeTUGZtKOsfMwnqF9ujN/ASUMbe8xDB42GT9X4nvL3xnUnpfGuRulTux6rhOklDlJEqeOSwvw09D8CMh2RJp1cyOhaZ4YxSKy763ho+PXMpl1vTJHdkRcI6gHbknbjuyK5/DTDYqeloMrVauT9Q79JPaZHzhuGVEnCGnqpDlCTtLAjyj4Xhx44yxrNOi2ybK+jf9vQY6UYLOHx+rC9OpEMUozETNgXCPnnYScD/Jp199Vms/x7PapzF6V6mF0b8Q0eBqXmqsK5K2o/uoTtlZMu6B2EIVN3IlMJs/wWLk7krObrtzT4nVfsPPahuqVtQwRLPdUr14QpCHq87LSDJISa5k+a9gva8yJgLzqGtoWLnnTwPzXRxjZRY16+wluurxnA3y/t57P7/tDuc/q1z0Bb8/j2Rn2LjP8v8/wT+5pFwm+SPBvNL4XOb3I6W80j/tX7IA7+L7Pf5hL+FV3GX5+NbetrvM/OdNnrb7bG4e1evhrNQpd9/W6/e+en2/zvnzh8Xig+VQxDkSzOtstr23SbJrb/1a4YddnmkMaBGUSRCxI8sh9q6cmpdRNUhY6fhSGTuDGvpP4nu/QIC895gaM0+gVn5rf/gGJ94OxTxIAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0aebbd17c3d59210a87798ec0501314a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="GAA Update State">a6195c8fc3991210a87798ec05013116</action_type>
+        <action_type_parent display_value="GAA Update State">6be7580fc3991210a87798ec0501311b</action_type_parent>
+        <attributes/>
+        <comment>Set state='archive-complete'</comment>
+        <compiled_snapshot>a6195c8fc3991210a87798ec05013116</compiled_snapshot>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>4e9403ef-4743-4733-8f0e-a7756c10fb17</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-25 13:24:48</sys_created_on>
+        <sys_id>638e7894c3e51210a87798ec0501315b</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-01-15 10:00:05</sys_updated_on>
+        <ui_id>35c5924a-8af4-42d2-9740-d5f9ebe4edc8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71W0W7bOgz9lUDPcWDHTu3krehQ4AJ3G7BuexkKg5bpxIBie7LcNTfIv4+KZcdN1C65XfuWUCR1eMgj+seW5SlbMNeP0tCdBdzHmTf1XIjCcB4hd2eu53vcZWNWwBrJEyCWyEuZkukBRKNt2+2NRFCYjko5+lal+mfsTXgjJRZqtyPXNK8rAZvvJoIsfJWLlM7Z4sf9mFUgKb9CyRbbo6NzAQpIUJDrtaT4BwJzrRTw1ZogjL50kC1VqE2lTRIzpDs5GtO/Jt2XgZ0CNEJvzPBRYZEiQctA1Dhmayio7lJu2ELJhgzESPq5EJveY5UXqi19DY91/h9d6k/Hg3sX7DFeElo/XhI+MGXE0JfBBt6xYdReMHlmH0DBHWHhqpE952XOsW55TTGDRqiboa11+FypvCzaEAWJOA8aL0WzLj61BLM+/6DlTU2wsdLEaSoML9ndqvzVs3ybF3uOzaEoOYiBK+q7b3MUeijqVSkVZay5zFvIY0aQZJ40Sle0ZU3+9bS7rdHWXxSoi4nXUFV5sYwrWT7kezhU3XqyFPRnkonyl740XxYT4PraCXUeJrdk/7A3fweZa9o+UhoK1jd+K/KfDf6jUSdZEE0BfYcHgecEaRQ4c/C5E0ZewtNkypMwYLsxqzf1jYC6PjBKRcQ/G81Hy69hMm57pUP2RFwTqAc0pO3GRuIw9eYzHmXcn89PFeRlB3HUigQ8kLdpt0MUVAL3R0dytnhcJu8zwHXyvjPojsAaFbcDfCThm85o9Dt9K/0+I9A/qnHbV+c4o09lgSPHGTTggNzV7ex8O9b1GNC0Wjp2OOleLmu8LJcS69qW4HDUcWfLMOj7C0NjMvi2DChlKS3hnd3EBsNYAkYNs9V/emLiZ9b40/otRybDlS2DpX7LkckQ2jIc139sN7HRzvZwnz0+9vafPz7W5l80PtbmXzQ+wSvGx97+88fH2vyLxsfa/IvGJ3rF+Mx3pzve+/9Lvnt732DTP7PG++f96Q7vH/h3WeDzWRhkkLrOLMhogWcROkmaJk7GI1pjbpRkWfQGC3wKL+3IaXTYiWsaOVji0yfgtV/gZ1zfTeXH/v4TQGZN19TdvbCGa/quM3Zvxctr2ljO2dOB67p/Z1Nf/N38Ph/Gz8ilp/mpXHqi30cuHszThHPnCl2SSxiETpIgODOOmICHVwEmf1Eu978BlGlj7tQOAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=638e7894c3e51210a87798ec0501315b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="GAA Delete Original Attachment">89e7d874c3515210a87798ec0501310d</action_type>
+        <action_type_parent display_value="GAA Delete Original Attachment">1036d0f0c3515210a87798ec0501319b</action_type_parent>
+        <attributes/>
+        <comment>Delete original attachment</comment>
+        <compiled_snapshot>89e7d874c3515210a87798ec0501310d</compiled_snapshot>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>4e9403ef-4743-4733-8f0e-a7756c10fb17</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:35:36</sys_created_on>
+        <sys_id>76aa5c03c3d91210a87798ec0501318f</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-01-15 10:00:05</sys_updated_on>
+        <ui_id>7ba5161f-90c7-4cc5-ad3a-da762a900bdf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71UwW6bQBD9FbRncI2BYHyzHLmK1DZSkuaSRmhYBnvVNZBlceJa/vfOGmyT2FGTNuoN3s7svPd2Zu7WTKRsxHiAYToMfe4FbjBw+zAMw2iIvB/0Xc91XWazHBZIkQCxQl6olKAlyNpg6/VEIWhMrUJZ38vUfMZuj9dKYa43GwpNRVVKWN22GYTwuZApnbPR3b3NSlB0v0bFRusXR28lKCFBSaFjRflLIjPWGvh8QRSsqx3lEyr0qjSQwgypJscW+tJed9XBKcEwdG2GTxrzFIlaBrJCmy0gJ92FWrGRVjUB5Eh6mctVJ+KpEr+olDewO9VG7CmeEUcvnhEraMnHsCfPOtFx6+NpmRSZnYOGa2LAda32TheCY9W4mWIGtdSTLtYEXJZaFHmToiGRb6PGC1kv8m+NrWx/f+eh64poY2nsooydG9n1vHjcezsV+dbZ9lAWHGQnFE3tqUBpWqGaF0rTjRVXoqFsM6KkRFJro2jNanFz/KYNeOpVUaIREy+gLEU+i0tVLMWWDqlb9GaSfnqZLB5NUTHLe8BN2R69N/SmhJ9v4VtQwtj2la6hZFPxey4earwwrCMXk8D3EicbpKHjg3fmgO+7Dvdh6AXJ0EuHEdvYrFpVEwlVdXCURMQPtfGj8bd1Mm7eyqRsjRgTqSW2pm3sdrD9yEdMA497URAdzQ16h5HIQMhYZLGoYljSt5ESU5sbYHtnZ+Dd44k2Tf/uqX4Du91UT4mSJTLrJT0CrB29dyhphz4pComQvxj5G9LyadpGtjM/+KuZnwvT8mwyR/7T+jwet4vIymhRHinJJMx61gVp1D/qfn8Qtsosx0qLvIG0lVK7arT0HK3DIFrExDK6G7zpT9bZOX7/+c55Zal8/Ab584poO6dFz0+21T/vkFcWxOH9n6+HZx3wX/aDR/LPojB1kjAB2g8BdyIYZI6PWQTRcBBlLn7gfrj/DbQAKCT6BwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=76aa5c03c3d91210a87798ec0501318f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="GAA Update State">a6195c8fc3991210a87798ec05013116</action_type>
+        <action_type_parent display_value="GAA Update State">6be7580fc3991210a87798ec0501311b</action_type_parent>
+        <attributes/>
+        <comment>Set state='archive-progress'</comment>
+        <compiled_snapshot>a6195c8fc3991210a87798ec05013116</compiled_snapshot>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>4e9403ef-4743-4733-8f0e-a7756c10fb17</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-25 13:24:48</sys_created_on>
+        <sys_id>a78e7894c3e51210a87798ec05013159</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2025-01-15 10:00:05</sys_updated_on>
+        <ui_id>251efa74-c386-4d5b-ad92-15aa078a56e6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71W0W7bOgz9lUDPcWDHTu3krehQ4AJ3G7BuexkKg5bpxIBie7LcNTfIv4+KZcdN1C65XfuWUCR1eMgj+seW5SlbMNeP0tCdBdzHmTf1XIjCcB4hd2eu53vcZWNWwBrJEyCWyEuZkukBRKNt2+2NRFCYjko5+lal+mfsTXgjJRZqtyPXNK8rAZvvJoIsfJWLlM7Z4sf9mFUgKb9CyRbbo6NzAQpIUJDrtaT4BwJzrRTw1ZogjL50kC1VqE2lTRIzpDs5GtO/Jt2XgZ0CNEJvzPBRYZEiQctA1Dhmayio7lJu2ELJhgzESPq5EJveY5UXqi19DY91/h9d6k/Hg3sX7DFeElo/XhI+MGXE0JfBBt6xYdReMHlmH0DBHWHhqpE952XOsW55TTGDRqiboa11+FypvCzaEAWJOA8aL0WzLj61BLM+/6DlTU2wsdLEaSoML9ndqvzVs3ybF3uOzaEoOYiBK+q7b3MUeijqVSkVZay5zFvIY0aQZJ40Sle0ZU3+9bS7rdHWXxSoi4nXUFV5sYwrWT7kezhU3XqyFPRnkonyl740XxYT4PraCXUeJrdk/7A3fweZa9o+UhoK1jd+K/KfDf6jUSdZEE0BfYcHgecEaRQ4c/C5E0ZewtNkypMwYLsxqzf1jYC6PjBKRcQ/G81Hy69hMm57pUP2RFwTqAc0pO3GRuIw9eYzHmXcn89PFeRlB3HUigQ8kLdpt0NsLCXW9amcLR6XyfsMcJ287wy6I7BGxe0AH0n4pjMa/U7fSr/PCPSPatz21TnO6FNZ4MhxBg04IHd1OzvfnnWqhKbV1rH+pHu5rPGHrr3Q8o47WwYSRyXQOjSDI5PBt2VAKUtpCe/sJjYYxhIwapit/tMTEz+zxp/WbzkyGa5sGSz1W45MhtCW4bj+Y7uJjXa2h/vs8bG3//zxsTb/ovGxNv+i8QleMT729p8/PtbmXzQ+1uZfND7RK8Znvjvd8d7/X/Ld2/sGm/6ZNd4/7093eP/Av8sCn8/CIIPUdWZBRgs8i9BJ0jRxMh7RGnOjJMuiN1jgU3hpR06jw05c08jBEp8+Aa/9Aj/j+m4qP/b3nwAya7qm7u6FNVzTd52xeyteXtPGcs6eDlzX/Tub+uLv5vf5MH5GLj3NT+XSE/0+cvFgniacO1foklzCIHSSBMGZccQEPLwKMPmLcrn/DaOpz/XUDgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a78e7894c3e51210a87798ec05013159"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=8889580fc3991210a87798ec05013110^sys_idNOT IN65e9a9dbc3559210a87798ec0501317a"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>4e9403ef-4743-4733-8f0e-a7756c10fb17</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="GAA GC Upload Attachment">90596d9bc3559210a87798ec0501313b</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/72T227bMAyGXyXwdZz5mMS5K1oUGLCtQNfDRVEYtEQnAmTJleW0WZB3H5U4TroWbdFhu7Mpkfz4U//d2hPcm3lRkmZjnhUsTtMsCgOYTibZFFmQBmEcxtwbegoqpJsAuUGmjQstQbYutl6fGgSLfKDN4Lrm7jMPR6w1BpXdbOgqF00tYXXTZVCELYTkdO7N7u6HXg2G6ls03mz9x5Fd1ZhLKFBS4iWWSCcMqcJHyfe5J4YKL4nyxFpgi4rYBpf7WV4ZzzWmkDlqSQcOMRx6+GRRcSSEEmSDQ68CRYNrs/Jm1rQUIEn4hZKr/sZCKLubvYKnRvyi4nE0PKo/857yOVHF+Zw4oMPNocfdyqYFw4vaCq12xSwU8oO5WraV+rGb1C0FS2ilPVpK22DOsXaTOdYOvPy50I+98udCbUXoDqVmIPs/6mdE0Vps3CJbcfVSw13w2ysLRYmONK+groWa57XRS7HtRejVaC7pZ1RK/UiMjZirETAnw4h0h9E5xc+24RswwmnyncpQsut4rcRDi1/dg4mLsEA2ZT7PJlM/SWPuFwEP/DBOgJeYpWUE3ma7lvyhdaPtpOpEyXey04WGGVHbE0JYYjf/Zrj30/StVzlODw/uEYTNS21ymrCW5IAjX4UvjeOe1qfNc0XJX84daO+e9zn3ybcEOiDQwekB9I0ZOvMUWksEdbBO9DfW6RnaWmrgg6N+vaWS4Lml3vTM+6boBO+iZ69u41+55iDec8882+N/MU0UTcdhmZX+hMWxnyQM/YL+/WScpFgUPEiw+LRp7n8DzIZYKIYGAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-22 14:00:15</sys_created_on>
+        <sys_id>65e9a9dbc3559210a87798ec0501317a</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-25 13:33:09</sys_updated_on>
+        <ui_id>066f9e2e-7db9-47ff-b157-88b895b0c9ad</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=8889580fc3991210a87798ec05013110^sys_idNOT IN02ebbd17c3d59210a87798ec0501314a,4aebbd17c3d59210a87798ec0501312d"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0eebbd17c3d59210a87798ec05013149</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-22 15:18:56</sys_created_on>
+        <sys_id>02ebbd17c3d59210a87798ec0501314a</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-25 13:33:16</sys_updated_on>
+        <ui_id>53873c34-0f61-4519-9b79-894361a32742</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/bOAz+Vw5GH9uc0/xs3op2AXq4NsAl68ulMBSJTrVTLM+W03bF/vcjJduxnXRbu3QPQ4DCcEiaoj5+JKU+ezozcWbSmT5PU7mMvNG/d8eejEiG789exFbgjbwgSA0zWRoE3rG3Zioj4fPcW0OSSh3NvdHca7f8uXc897hexQoeJ4tPwM2U38OKoR6Nx0o/XAItA8lofHl+Mbua3Exn57OPU2fAtQDr6ioysIQkdyegdRRKUCIIGQeTOuOppGWuWTwmof3seT6fe5mcPcXwN1uAop8jehT+5uQRHwkwEehIPZUWIVMplPp7GZlSVUqd51IuG04FhCxTJrDwbH+tahFd0FYLFeMGQQwgSXQSuIyUhibJNoYrFglmdPJS3DoRLiCra1e+ewwUREtzXyq7Pj2/4h9ivII0ZUuH/dQkMlpa6HPxz6Kfe9wr+Gnd56uwv853+87wn34bfr9MAGXgG7XROjK48x9C/1UwnNtt/zG1hb1/MDL5MZKfM7gSm00zES4GC35yJvqDk+7ZUJwMh8I/GYo+74jesBuCaCS8ziTXU0oTrgMLDTWp0qbRWApbULCCyAQrFsfInCBO9FpW04Vtq7VUKGqFmItA2GS0HBwt3ClrbXJ0yxLJFjYD8VvaSpQptYvVur6/V5Rzv9cgVK0L19orvh3xdfFiyfOJrVlLsWjZqlT/0drqcn+bFvGG78lBCoiZkl8YATrWyYo54v41ndygDc4VIdNYsafbw3ihx2G8HMbLYbwcxsthvOxpvPB7qUQCkb3XSIETBoX5/YZir9xs6tZ4I0p5ImNDlF6j3sJeCDFQDGDLY76hn3GKJjFL0J2BBAX1DdieaesTWULaCqFxsXwk4Zo7Kg71VGvYm6vBfSecZvSZvHTzmpZFD7Jc0RaN2gqkAKjQXDjM6xkwTWeWpN6ofezBo4FIgChjK1tEKaEKmWCBlAIqCbcqkjqVX9B31ye7EHAjvEyLlhwmMQHlJIbKL1dqla2iGxclnVJcE7zdAJdLLuvHF1RkKWChxxQ1hZHHFE7v9cM/RQRjGdkN5kqlOVPlL2aQ74vMQOoygHEHnzMycOvmrgMXNrHwO7Rw9fMLWZEWC9ZIUYbR5MR1WTVbZWQaDnNinO6RGP7vS427RgZc4y4y4IeDU9Zjp71Fu3Pqt/1Fvw0MXzqDYZsPumeVDH0gxuRTfZOm2v+H8kzpYomihAnePeVq+A652m9K8sKr4lAvxTID1WMGyusHDNS/dLSwTfOthwrvB7rJrtqnHpMHChG5E5UJ196+xNmO0mwSL021Jkln+PGfY1q2IKoQA789HHDe6QMRtdfrdRaDrs9E1xdC8ApRN+FtxZsTdKG1Aha9D0P3PGbCHIXdDaXQ/vKBs5Mid8QIR7bUZVUAl3SRn5HsqvjvMimeMDmSV0UPOvmP2LyRff0fGDYCyKcWAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8eebbd17c3d59210a87798ec0501312c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-22 15:18:56</sys_created_on>
+        <sys_id>4aebbd17c3d59210a87798ec0501312d</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-25 13:33:16</sys_updated_on>
+        <ui_id>4e9403ef-4743-4733-8f0e-a7756c10fb17</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=8889580fc3991210a87798ec05013110"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=8889580fc3991210a87798ec05013110"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>22e58115c362d610915b35dc050131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110_table_name_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:32:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>aee58115c362d610915b35dc050131a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Changed Fields</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110_changed_fields_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:32:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-21 13:32:04</sys_created_on>
+        <sys_id>eee58115c362d610915b35dc050131ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110_current_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-10-21 13:32:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_8889580fc3991210a87798ec05013110"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_8889580fc3991210a87798ec05013110"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=345766000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>26000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Handle Archive Attachment request for Google Cloud with 'archive-and-delete' type.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>gaa_gc_archive_attachment_archiveanddelete</internal_name>
+        <label_cache>[{"name":"c8890444-e874-4bcb-832c-eb17629a1f74.__status__","label":"4 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","usedInstances":{"7f2c4ac1-e70c-4451-9609-48d5889e2693":["error"]},"attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"53873c34-0f61-4519-9b79-894361a32742.__status__","label":"5 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","usedInstances":{"61dfa750-e50b-4527-a0a2-38a7ce24374d":["error"]},"attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Archived Attachment Record","reference":"x_gent3_gaa_archived_attachment","reference_display":"Archived Attachment","type":"reference","base_type":"reference","usedInstances":{"9db15d27-bbe4-46be-bd58-3d3e9a90aea6":["gaa_record"],"04d231fb-15b9-43a1-bffa-08079644c965":["aa_record"],"7ba5161f-90c7-4cc5-ad3a-da762a900bdf":["aa_record"],"37a32489-7ba6-4c85-8702-8b1c46534c37":["gaa_record"],"066f9e2e-7db9-47ff-b157-88b895b0c9ad":["aa_record"],"61dfa750-e50b-4527-a0a2-38a7ce24374d":["aa_record"],"251efa74-c386-4d5b-ad92-15aa078a56e6":["aa_record"],"35c5924a-8af4-42d2-9740-d5f9ebe4edc8":["aa_record"],"7b092cc1-6423-4251-b41d-69dce3e59b3a":["aa_record"],"4f1e2183-8301-46c7-9219-83c76f42e73a":["aa_record"],"2b5bf9e0-7443-433d-8b6f-fcf95bc44c43":["aa_record"],"9dfcd68c-44f0-421d-bf3b-506e1d9be432":["aa_record"],"7f2c4ac1-e70c-4451-9609-48d5889e2693":["aa_record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>GAA GC Archive Attachment (archive-and-delete)</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="GAA GC Archive Attachment (archive-and-delete)">8889580fc3991210a87798ec05013110</parent_flow>
+        <remote_trigger_id>07df7bbec3191210a87798ec0501314e</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>034a2559c326d610915b35dc0501313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <type>flow</type>
+        <version/>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=034a2559c326d610915b35dc0501313e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=034a2559c326d610915b35dc0501313e"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=034a2559c326d610915b35dc0501313e^sys_idNOT IN134a2559c326d610915b35dc0501313f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>034a2559c326d610915b35dc0501313e</id>
+        <name>GAA GC Archive Attachment (archive-and-delete)</name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>134a2559c326d610915b35dc0501313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=134a2559c326d610915b35dc0501313f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=034a2559c326d610915b35dc0501313e^sys_idNOT IN174a2559c326d610915b35dc05013140,1b4a2559c326d610915b35dc0501315d,df4a2559c326d610915b35dc05013165"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">034a2559c326d610915b35dc0501313e</model>
+        <model_id>034a2559c326d610915b35dc0501313e</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>174a2559c326d610915b35dc05013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=174a2559c326d610915b35dc05013140"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">034a2559c326d610915b35dc0501313e</model>
+        <model_id>034a2559c326d610915b35dc0501313e</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>1b4a2559c326d610915b35dc0501315d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1b4a2559c326d610915b35dc0501315d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="GAA GC Archive Attachment (archive-and-delete)">034a2559c326d610915b35dc0501313e</model>
+        <model_id>034a2559c326d610915b35dc0501313e</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>df4a2559c326d610915b35dc05013165</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=df4a2559c326d610915b35dc05013165"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=034a2559c326d610915b35dc0501313e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>134a2559c326d610915b35dc05013177</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e_table_name_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>574a2559c326d610915b35dc05013162</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Changed Fields</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e_changed_fields_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:39</sys_created_on>
+        <sys_id>9f4a2559c326d610915b35dc05013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e_current_en</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_034a2559c326d610915b35dc0501313e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_034a2559c326d610915b35dc0501313e"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>8889580fc3991210a87798ec05013110</sys_id>
+        <latest_snapshot>034a2559c326d610915b35dc0501313e</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch3-hotfix2-11-10-2025_11-13-2025_2045.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=8889580fc3991210a87798ec05013110^sys_idNOT IN774a6559c326d610915b35dc05013154"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"774a6559c326d610915b35dc05013154","name":"plan","plan_signature":null}}</plan>
+        <plan_id>8889580fc3991210a87798ec05013110</plan_id>
+        <snapshot>0a66b5d0472db610e2d654f3836d4354</snapshot>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-17 12:12:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>774a6559c326d610915b35dc05013154</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-17 12:12:41</sys_updated_on>
+        <trigger display_value="">bb4a6559c326d610915b35dc05013152</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=8889580fc3991210a87798ec05013110"/>
+</record_update>

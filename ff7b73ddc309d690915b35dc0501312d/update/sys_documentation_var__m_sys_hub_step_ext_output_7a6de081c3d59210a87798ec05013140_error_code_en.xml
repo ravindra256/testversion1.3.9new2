@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="error_code" label="Error Code" language="en" table="var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>error_code</element>
+            <help/>
+            <hint/>
+            <label>Error Code</label>
+            <language>en</language>
+            <name>var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>sergeyp</sys_created_by>
+            <sys_created_on>2024-11-20 09:22:44</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Error Code</sys_name>
+            <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7a6de081c3d59210a87798ec05013140_error_code_en</sys_update_name>
+            <sys_updated_by>sergeyp</sys_updated_by>
+            <sys_updated_on>2024-11-20 09:22:44</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

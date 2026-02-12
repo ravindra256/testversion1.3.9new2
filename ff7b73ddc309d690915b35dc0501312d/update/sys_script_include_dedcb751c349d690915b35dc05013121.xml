@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_gent3_gaa_gc.GAAGCProcessor</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>GAAGCProcessor</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * Genus Attachments Archiver - Google Cloud Processor
+ * 
+ * @author Sergey Popov
+ */
+class GAAGCProcessor extends x_gent3_gaa.GAAAbstractProcessor {
+    // Repository type
+    static REPOSITORY_TYPE = "gc";
+
+    // System property containing Privacy Policy Consent for GC connector
+    static SYSPROP_PRIVACY_POLICY_CONSENT = "x_gent3_gaa_gc.privacy_policy_consent";
+
+    // Prefix used for async request ecc_correlator on object upload to GC
+    static GAAGC_ECC_CORRELATOR_UPLOAD_PREFIX = "GAA_GC_UPLOAD_";
+
+    // Prefix used for async request ecc_correlator on object download from GC
+    static GAAGC_ECC_CORRELATOR_DOWNLOAD_PREFIX = "GAA_GC_DOWNLOAD_";
+
+    // Google Cloud connection utils
+    gcUtils = new GAAGCUtils();
+
+
+    // ***************************************************************************************
+    // Implement abstract methods
+    // ***************************************************************************************
+
+    /**
+     * Validate repository profile.
+     * Check if the repository type fits current processor.
+     * Throws error if repository profile is wrong.
+     * 
+     * @param {object} repo Repository profile object 
+     * @throws Error on wrong repository profile.
+     */
+    validateRepositoryProfile(repo) {
+        if (repo.type != GAAGCProcessor.REPOSITORY_TYPE)
+            throw new Error("Repository type is not supported by GAAGCProcessor: " + repo.type);
+    }
+
+
+    /**
+    * Execute async upload request to the external repository. 
+    * Request must have ECC correlator prefix returned by getAsyncUploadEccCorrelatorPrefix() method.
+    * @param {GlideRecord} gaaGR GAA record
+    */
+    asyncUploadStart(gaaGR) {
+        let repo = this.getRepositoryProfile(gaaGR);
+
+        let attSysId = gaaGR.getValue("att_sys_id");
+        let attContentType = gaaGR.getValue("att_content_type");
+
+        let request = this.gcUtils.getAuthenticatedRequest(repo, "POST");
+        request.setEndpoint(this.gcUtils.getObjectUploadURL(gaaGR, "media"));
+        request.setRequestHeader("Content-Type", attContentType);
+        request.setRequestBodyFromAttachment(attSysId);
+        request.setEccCorrelator(this.getAsyncUploadEccCorrelatorPrefix() + gaaGR.sys_id);
+        request.executeAsync();
+    }
+
+
+    /**
+    * Return ECC correlator prefix for upload request. Used for async upload complete handler.
+    * @returns {string} ECC correlator prefix
+    */
+    getAsyncUploadEccCorrelatorPrefix() {
+        return GAAGCProcessor.GAAGC_ECC_CORRELATOR_UPLOAD_PREFIX;
+    }
+
+
+    /**
+    * Return external repository UI URL for the specified GAA record, if possible.
+    * If no URL can be determined - returns an empty string.
+    * @param {GlideRecord} gaaGR GAA record
+    * @returns {string} External repository UI URL
+    */
+    getObjectCloudUIURL(gaaGR) {
+        return this.gcUtils.getObjectCloudUIURL(gaaGR);
+    }
+
+
+    /**
+    * Execute async download request to the external repository. 
+    * Request must have ECC correlator prefix returned by getAsyncDownloadEccCorrelatorPrefix() method.
+    * @param {GlideRecord} gaaGR GAA record
+    */
+    asyncDownloadStart(gaaGR) {
+        let filename = gaaGR.getValue("att_file_name");
+        let tableName = gaaGR.getValue("att_table_name");
+        let recordSysId = gaaGR.getValue("att_table_sys_id");
+        let encryptionContextSysId = gaaGR.getValue("att_encryption_context");
+
+        let repo = this.getRepositoryProfile(gaaGR);
+        let request = this.gcUtils.getAuthenticatedRequest(repo, "GET");
+
+        request.setEndpoint(this.gcUtils.getObjectDownloadURL(gaaGR));
+        request.setEccCorrelator(GAAGCProcessor.GAAGC_ECC_CORRELATOR_DOWNLOAD_PREFIX + gaaGR.sys_id);
+        request.saveResponseBodyAsAttachment(tableName, recordSysId, filename, encryptionContextSysId);
+        request.executeAsync();
+    }
+
+
+    /**
+    * (Override) Return ECC correlator prefix for download request. Used for async download complete handler.
+    * @returns {string} ECC correlator prefix
+    */
+    getAsyncDownloadEccCorrelatorPrefix() {
+        return GAAGCProcessor.GAAGC_ECC_CORRELATOR_DOWNLOAD_PREFIX;
+    }
+
+
+    /**
+    * (Override) Delete data from the external repository for the specified GAA record.
+    * Deletes the data synchronously.
+    * Does not update any GAA record properties.
+    * @param {GlideRecord} gaaGR GAA record
+    */
+    deleteExtRepositoryDataExecute(gaaGR) {
+        // DELETE https://storage.googleapis.com/storage/v1/b/bucket/o/object
+        let repo = this.getRepositoryProfile(gaaGR);
+        let request = this.gcUtils.getAuthenticatedRequest(repo, "DELETE");
+        request.setEndpoint(this.gcUtils.getObjectDeleteURL(gaaGR));
+
+        let response = request.executeAsync();
+        response.waitForResponse(10); // This request takes several milliseconds, so it's ok to perform it synchronously.
+        let responseCode = response.getStatusCode();
+
+        if (responseCode < 200 || responseCode > 299)
+            throw new Error("Error deleting repository data. Response code from GC: " + responseCode);
+    };
+
+    	
+    /**
+     * Check if Connector's Privacy Policy is accepted
+     * @param {boolean} failIfNotAccepted Throw an exception with description if the policy is not accepted.
+     * @returns true if accepted
+     */
+    checkPrivacyPolicy(failIfNotAccepted) {
+        let accepted = "true" == gs.getProperty(GAAGCProcessor.SYSPROP_PRIVACY_POLICY_CONSENT, "false");
+
+        if (!accepted && failIfNotAccepted) 
+            throw new Error ("GAA GC Privacy Policy is not accepted. Go to 'Privacy Policy/GAA Google Cloud Connector Privacy Policy' and accept the policy.");
+
+        return accepted;
+    }
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-10-04 09:19:26</sys_created_on>
+        <sys_id>dedcb751c349d690915b35dc05013121</sys_id>
+        <sys_mod_count>250</sys_mod_count>
+        <sys_name>GAAGCProcessor</sys_name>
+        <sys_package display_value="Genus Attachment Archiver - Google Cloud Connector" source="x_gent3_gaa_gc">ff7b73ddc309d690915b35dc0501312d</sys_package>
+        <sys_policy>protected</sys_policy>
+        <sys_scope display_value="Genus Attachment Archiver - Google Cloud Connector">ff7b73ddc309d690915b35dc0501312d</sys_scope>
+        <sys_update_name>sys_script_include_dedcb751c349d690915b35dc05013121</sys_update_name>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-03 09:39:52</sys_updated_on>
+    </sys_script_include>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>dedcb751c349d690915b35dc05013121</id>
+        <sys_created_by>sergeyp</sys_created_by>
+        <sys_created_on>2024-12-03 09:39:51</sys_created_on>
+        <sys_id>2411c13493529a50ac0b346efaba10eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>sergeyp</sys_updated_by>
+        <sys_updated_on>2024-12-03 09:39:51</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>
